@@ -103,7 +103,7 @@ main { padding: 0 var(--gutter); }
 .prose li { margin-bottom: 0.4rem; }
 .prose li::marker { color: var(--accent); }
 .prose a { color: var(--accent); text-underline-offset: 3px; }
-.prose > h2:first-child { margin-top: 0; }
+.prose > :is(h2, h3):first-child { margin-top: 0; }
 
 figure { margin: 0; }
 figure.wide { margin: 2rem auto 2.75rem; }
