@@ -5,8 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bolt — Ellen Yang</title>
 <meta name="description" content="Bolt. Product design work by Ellen Yang.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ellen Yang">
 <meta property="og:title" content="Bolt — Ellen Yang">
-<meta property="og:image" content="../images/home/image-asset.jpg">
+<meta property="og:description" content="Bolt. Product design work by Ellen Yang.">
+<meta property="og:image" content="https://ellenydesign.cloud/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ellen Yang, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,18 +54,18 @@
 <li>Self serve representment submission via Merchant Dashboard - adding a workflow in the transaction details page for merchants to upload evidence and submit dispute details to the relevant PSP.</li>
 </ul>
 <p><strong>As a merchant,</strong> I will find disputes that require representment on the Disputes Dashboard by navigating to the Disputes tab of the Merchant Dashboard. Clicking into any individual dispute, I should see the <strong>Transaction details</strong> page with a section for disputes.</p>
-<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-07-46-pm.png" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-07-46-pm.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-07-46-pm.jpg" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-07-46-pm.jpg" alt="Bolt Merchant Dashboard Disputes tab listing two disputes that need action, with a filter panel on the right" width="2000" height="988" loading="lazy" decoding="async"></a></figure>
 <p>When a user clicks on an individual dispute, it opens the transaction details modal with the dispute inside and you’re taken back to the transaction tab, this behavior was very confusing.</p>
-<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-15-37-pm.png" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-15-37-pm.png" alt="" loading="lazy" decoding="async"></a></figure>
-<figure class="wide"><a href="../images/bolt/group-326.png" class="zoom"><img src="../images/bolt/group-326.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-15-37-pm.jpg" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-15-37-pm.jpg" alt="Bolt Merchant Dashboard navigation bar with the Transactions tab selected" width="2000" height="186" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/group-326.png" class="zoom"><img src="../images/bolt/group-326.png" alt="Original transaction details modal with the View Disputes option circled in the Available Actions dropdown" width="1159" height="897" loading="lazy" decoding="async"></a></figure>
 <p>Viewing the dispute requires the user to select an action from the dropdown which triggers yet another modal on top of an existing modal!</p>
-<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-21-05-pm.png" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-21-05-pm.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/screen-shot-2022-02-25-at-10-21-05-pm.jpg" class="zoom"><img src="../images/bolt/screen-shot-2022-02-25-at-10-21-05-pm.jpg" alt="Original dispute modal stacked on top of the transaction details modal" width="2000" height="1122" loading="lazy" decoding="async"></a></figure>
 <p>Exploring the option to have the transaction details with dispute on a full page instead of inside a modal.</p>
-<figure class="wide"><a href="../images/bolt/transaction-with-dispute.jpg" class="zoom"><img src="../images/bolt/transaction-with-dispute.jpg" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/transaction-with-dispute.jpg" class="zoom"><img src="../images/bolt/transaction-with-dispute.jpg" alt="Exploration of transaction and dispute details on one full page, with customer info, order total and event history" width="1222" height="1385" loading="lazy" decoding="async"></a></figure>
 <p>Adding some visual elements to the page to create more hierarchy of different important elements on the page.</p>
-<figure class="wide"><a href="../images/bolt/transaction-details.jpg" class="zoom"><img src="../images/bolt/transaction-details.jpg" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bolt/transaction-details.jpg" class="zoom"><img src="../images/bolt/transaction-details.jpg" alt="Transaction details page with separate sections for customer details, transaction insights, dispute and subscription" width="1236" height="1660" loading="lazy" decoding="async"></a></figure>
 <p>Transaction details page with and without dispute modal - <strong>the modular layout makes it flexible for this page to have certain elements when necessary and omit details when it’s not needed</strong>. Ex: when users have the Fraud and Dispute feature enabled, the dispute module is shown vs. when users don’t have that feature enabled, we can have the option to hide the module on the page.</p>
-<div class="gallery grid grid-2"><figure class="tile"><a href="../images/bolt/transaction-details-with-dispute.png" class="zoom"><img src="../images/bolt/transaction-details-with-dispute.png" alt="" loading="lazy" decoding="async"></a></figure><figure class="tile"><a href="../images/bolt/transaction-details-without-dispute.png" class="zoom"><img src="../images/bolt/transaction-details-without-dispute.png" alt="" loading="lazy" decoding="async"></a></figure></div>
+<div class="gallery grid grid-2"><figure class="tile"><a href="../images/bolt/transaction-details-with-dispute.png" class="zoom"><img src="../images/bolt/transaction-details-with-dispute.png" alt="Final transaction details page with a dispute section and Submit Evidence and Accept Dispute buttons" width="1440" height="2052" loading="lazy" decoding="async"></a></figure><figure class="tile"><a href="../images/bolt/transaction-details-without-dispute.png" class="zoom"><img src="../images/bolt/transaction-details-without-dispute.png" alt="Final transaction details page without a dispute, showing customer information, order summary, order score and events" width="1440" height="2052" loading="lazy" decoding="async"></a></figure></div>
 <p>Final Self-serve dispute submission flow</p>
 <div class="embed"><iframe src="https://www.figma.com/embed?embed_host=oembed&amp;url=https://www.figma.com/proto/agSBuk2vKYMVJ6Y3RU5Pog/submit-dispute-flow?page-id=0%3A1&amp;node-id=2%3A774&amp;viewport=241%2C48%2C0.6&amp;scaling=scale-down" loading="lazy" allowfullscreen title="Embedded prototype"></iframe></div>
   </div>
@@ -72,7 +79,7 @@
     <span>© Ellen Yang</span>
   </div>
 </footer>
-<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<dialog class="lightbox" aria-label="Enlarged image"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
 <script src="../site.js" defer></script>
 </body>
 </html>

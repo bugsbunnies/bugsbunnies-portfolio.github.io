@@ -5,8 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Bugsnag — Ellen Yang</title>
 <meta name="description" content="Bugsnag. Product design work by Ellen Yang.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ellen Yang">
 <meta property="og:title" content="Bugsnag — Ellen Yang">
-<meta property="og:image" content="../images/home/image-asset.jpg">
+<meta property="og:description" content="Bugsnag. Product design work by Ellen Yang.">
+<meta property="og:image" content="https://ellenydesign.cloud/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ellen Yang, Product Designer">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -47,22 +54,22 @@
 </ul>
 <p><strong>The project shown below is the TLDR version, for a more detailed case study, please view</strong> <a href="https://www.figma.com/proto/iGGhnnAhJDnXKS41cB8p3i/ellen-yang-bugnsag-stability-center?node-id=2%3A31&amp;page-id=0%3A1&amp;scaling=contain&amp;viewport=241%2C48%2C0.07" target="_blank" rel="noopener"><strong>here</strong></a><strong>.</strong></p>
 <p>Different card layout and content display explorations</p>
-<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe.png" alt="" loading="lazy" decoding="async"></a></figure>
-<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe2.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe2.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe.png" alt="Wireframe of project cards in three columns with stability score, latest release and open errors" width="1297" height="634" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe2.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe2.png" alt="Wireframe of wide project cards stacked in a list beside a possible activity feed" width="1300" height="691" loading="lazy" decoding="async"></a></figure>
 <p>Exploring the idea of favoriting/starring a project, giving users the flexibility to pick projects they care about and pin them to the top for easier access</p>
-<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe3.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe3.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-wireframe3.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-wireframe3.png" alt="Wireframe of the Bugsnag dashboard with starred projects above unstarred projects" width="835" height="694" loading="lazy" decoding="async"></a></figure>
 <p>What should the look and feel of these cards be so the information on these can be consumed by first time and returning users without feeling overwhelmed?</p>
-<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-hi.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-hi.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-hi.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-hi.png" alt="Three color explorations of the project card dashboard: dark cards, light cards and cards with colored headers" width="1823" height="488" loading="lazy" decoding="async"></a></figure>
 <p>What should we show when the project cards are loading, when the cards don’t have any data or when the users isn’t on the right plan?</p>
-<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-loading.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-loading.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/multi-proj-overview-loading.png" class="zoom"><img src="../images/bugsnag/multi-proj-overview-loading.png" alt="Project card states: loading, missing stability data, and a prompt to update the Bugsnag library" width="1674" height="496" loading="lazy" decoding="async"></a></figure>
 <p>How will the new overview page affect the current project selector? We decided that it was sensible to switch over to a hamburger side navigation menu for better navigation instead of the existing dropdown UI, the new overview page can also be accessed via the side nav.</p>
-<figure class="wide"><a href="../images/bugsnag/600-dashboard-overview-1x.png" class="zoom"><img src="../images/bugsnag/600-dashboard-overview-1x.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/600-dashboard-overview-1x.jpg" class="zoom"><img src="../images/bugsnag/600-dashboard-overview-1x.jpg" alt="Old project selector dropdown next to the new side navigation menu in Bugsnag" width="2000" height="836" loading="lazy" decoding="async"></a></figure>
 <p>In addition to accessing the new overview page, users will also be able to use the new side nav as the project selector to replace the old dropdown.</p>
-<figure class="wide"><a href="../images/bugsnag/side-nav-open.gif" class="zoom"><img src="../images/bugsnag/side-nav-open.gif" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><video src="../images/bugsnag/side-nav-open.mp4" poster="../images/bugsnag/side-nav-open-poster.jpg" width="640" height="442" muted loop playsinline controls preload="none" aria-label="Bugsnag side navigation opening over the error inbox"></video></figure>
 <p>The old stability indicator is too limited when it comes to accessibility and depends solely on color and color alone so that was a big problem for color blind users. We decided to modify the stability indicator to add an addition text label with each indicator so people can still understand the health of their project even if they can’t distinguish using purely colors.</p>
-<figure class="wide"><a href="../images/bugsnag/stability-indicator-ellenyang.png" class="zoom"><img src="../images/bugsnag/stability-indicator-ellenyang.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/stability-indicator-ellenyang.png" class="zoom"><img src="../images/bugsnag/stability-indicator-ellenyang.png" alt="Old stability indicators that rely on color alone, next to new ones labeled Above Target, Below Target and Critical Stability" width="892" height="623" loading="lazy" decoding="async"></a></figure>
 <p>The new Stability Center</p>
-<figure class="wide"><a href="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" class="zoom"><img src="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" alt="" loading="lazy" decoding="async"></a></figure>
+<figure class="wide"><a href="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" class="zoom"><img src="../images/bugsnag/new-stability-center-bugsnag-ellenyang.png" alt="Final Bugsnag Stability Center with starred project cards showing session stability, user stability and errors for review" width="1523" height="919" loading="lazy" decoding="async"></a></figure>
   </div>
   <a class="next" href="../webdesign/"><span class="eyebrow">Next project</span><span class="next-name">Web UI Design →</span></a>
 </article>
@@ -74,7 +81,7 @@
     <span>© Ellen Yang</span>
   </div>
 </footer>
-<div class="lightbox" hidden><img alt=""><button type="button" aria-label="Close">×</button></div>
+<dialog class="lightbox" aria-label="Enlarged image"><button type="button" aria-label="Close">×</button><img alt=""></dialog>
 <script src="../site.js" defer></script>
 </body>
 </html>
