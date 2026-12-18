@@ -76,6 +76,7 @@ main { padding: 0 var(--gutter); }
 .work { max-width: var(--wide); margin: 0 auto; padding-bottom: 4rem; scroll-margin-top: 5rem; }
 .section-title { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: clamp(1.25rem, 2.5vw, 2rem); }
+@media (max-width: 640px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; } }
 .card { text-decoration: none; display: block; }
 .thumb { aspect-ratio: 1; overflow: hidden; border-radius: 6px; background: var(--surface); }
 .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.7,.2,1); }
@@ -93,7 +94,7 @@ main { padding: 0 var(--gutter); }
 
 /* ---------- case study prose ---------- */
 .prose { max-width: var(--wide); margin: 0 auto; padding-bottom: 3rem; }
-.prose > :is(p, h2, h3, ul, .lede) { max-width: var(--measure); margin-left: auto; margin-right: auto; }
+.prose > :is(p, h2, h3, ul, .lede) { max-width: var(--measure); }
 .prose h2 { font-size: clamp(1.5rem, 2.6vw, 2rem); font-weight: 400; line-height: 1.25; letter-spacing: -0.01em; margin-top: 3rem; margin-bottom: 1rem; }
 .prose h3 { font-size: 1.15rem; font-weight: 500; margin-top: 2.5rem; margin-bottom: 0.5rem; }
 .prose .lede { font-size: 1.2rem; color: var(--muted); }
@@ -106,14 +107,14 @@ main { padding: 0 var(--gutter); }
 
 figure { margin: 0; }
 figure.wide { margin: 2rem auto 2.75rem; }
-figure video { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+figure video { display: block; max-width: 100%; height: auto; }
 figure img, figure video { border-radius: 6px; background: var(--surface); }
 figcaption { font-size: 0.88rem; color: var(--muted); margin-top: 0.6rem; }
 .zoom { display: block; cursor: zoom-in; }
 figure.linked a { display: block; }
 figure.linked img { transition: transform .3s, box-shadow .3s; }
 figure.linked a:hover img { transform: translateY(-2px); box-shadow: 0 12px 32px rgba(0,0,0,.12); }
-.prose > p.cta { text-align: center; margin: -1rem auto 3rem; }
+.prose > p.cta { margin: -1rem 0 3rem; }
 .prose .cta a.btn { color: var(--accent-ink); text-decoration: none; }
 
 .gallery { margin: 2rem auto 2.75rem; }
@@ -157,7 +158,7 @@ figure.linked a:hover img { transform: translateY(-2px); box-shadow: 0 12px 32px
 }
 
 /* ---------- photos ---------- */
-.photos > p { text-align: center; color: var(--muted); }
+.photos > p { color: var(--muted); }
 
 /* ---------- about ---------- */
 .about {
