@@ -57,6 +57,28 @@ main { padding: 0 var(--gutter); }
 
 /* ---------- hero ---------- */
 .hero { max-width: var(--wide); margin: 0 auto; padding: clamp(4rem, 14vh, 9rem) 0 clamp(3rem, 10vh, 6rem); }
+.untangle { display: block; width: 100%; height: auto; overflow: visible; }
+.untangle path, .untangle .in { fill: none; stroke: var(--accent); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.untangle > g { opacity: 0; transform: translateY(14px); transition: opacity .25s; }
+.untangle.done > g { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s ease; }
+.untangle.done > g:nth-of-type(2) { transition-delay: .2s; }
+.untangle.done > g:nth-of-type(3) { transition-delay: .4s; }
+.untangle .in { stroke-width: 2; }
+.untangle .soft { opacity: .45; }
+.untangle .solid { fill: var(--accent); stroke: none; }
+/* the sun glows once, then goes back to its outline */
+.untangle .sun, .untangle .rays { transform-box: fill-box; transform-origin: center; }
+.untangle .sun { fill: var(--accent); fill-opacity: 0; }
+.untangle .rays { opacity: 0; }
+.untangle.done .sun { animation: sun-glow 1.9s ease-in-out 1.2s; }
+.untangle.done .rays { animation: sun-rays 1.9s ease-in-out 1.2s; }
+@keyframes sun-glow { 45% { fill-opacity: .28; transform: scale(1.1); } }
+@keyframes sun-rays { 0% { opacity: 0; transform: scale(.72) rotate(-14deg); } 45% { opacity: 1; transform: none; } 100% { opacity: 0; transform: scale(1.22) rotate(14deg); } }
+@media (prefers-reduced-motion: reduce) { .untangle > g, .untangle .sun, .untangle .rays { transition: none !important; animation: none !important; } }
+@media (min-width: 900px) { .hero { display: grid; grid-template-columns: minmax(0, 53vw) minmax(0, 1fr); gap: clamp(1.25rem, 2.5vw, 2rem); align-items: center; } }
+/* same three columns as the project cards, so the drawing lines up with the third */
+@media (min-width: 1000px) { .hero { grid-template-columns: repeat(3, minmax(0, 1fr)); } .hero-text { grid-column: span 2; } }
+@media (max-width: 899px) { .untangle { max-width: 22rem; margin-top: 2.5rem; } }
 .hero h1 {
   margin: 0; max-width: 22ch;
   font-size: clamp(2rem, 4.6vw, 3.6rem); font-weight: 300; line-height: 1.12; letter-spacing: -0.02em;
@@ -74,7 +96,7 @@ main { padding: 0 var(--gutter); }
 
 /* ---------- work grid ---------- */
 .work { max-width: var(--wide); margin: 0 auto; padding-bottom: 4rem; scroll-margin-top: 5rem; }
-.section-title { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.section-title { font-size: 0.78rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.5rem; }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: clamp(1.25rem, 2.5vw, 2rem); }
 @media (max-width: 640px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem 1rem; } }
 .card { text-decoration: none; display: block; }
